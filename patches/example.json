@@ -1,0 +1,5 @@
+{
+  "format":1,"name":"Modern British","category":"High Gain","favorite":true,"midiProgram":10,
+  "inputDb":0.0,"masterDb":-3.0,"mix":1.0,"cabEnabled":true,"cabPath":"C:/NAM/IR/4x12.wav",
+  "slots":[{"enabled":true,"modelPath":"C:/NAM/JCM.nam","displayName":"JCM Capture","gainDb":0.0,"outputDb":0.0,"mix":1.0,"quality":1.0}]
+}

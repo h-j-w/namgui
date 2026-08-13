@@ -1,0 +1,12 @@
+* { -fx-font-family: "Segoe UI"; }
+.root { -fx-background-color:#0c0d0f; }
+.header { -fx-background-color:#111214; -fx-border-color:#d8922e; -fx-border-width:0 0 2 0; }
+.title { -fx-text-fill:#f2f2f2; -fx-font-size:20px; -fx-font-weight:bold; }
+.button { -fx-background-color:#25272a; -fx-text-fill:#eee; -fx-border-color:#4b4d51; }
+.accent { -fx-background-color:#9c641d; }
+.text-field,.combo-box,.list-view { -fx-background-color:#17181a; -fx-control-inner-background:#17181a; -fx-text-fill:#eee; }
+.label { -fx-text-fill:#d7d7d7; }
+.rack { -fx-background-color:#17181a; -fx-border-color:#37393c; -fx-border-radius:8; -fx-background-radius:8; }
+.slot { -fx-background-color:#202124; -fx-border-color:#44464a; -fx-border-radius:7; -fx-background-radius:7; }
+.slot-name { -fx-text-fill:#f0f0f0; -fx-font-weight:bold; }
+.tuner { -fx-text-fill:#ffbd54; -fx-font-size:30px; -fx-font-weight:bold; }
